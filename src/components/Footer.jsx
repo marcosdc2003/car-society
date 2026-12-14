@@ -1,4 +1,4 @@
-import { MapPin } from 'lucide-react';
+import { Lock, MapPin } from 'lucide-react';
 import { SITE } from '../config/site.js';
 import { generalWhatsappUrl } from '../lib/whatsapp.js';
 import { InstagramIcon, WhatsAppIcon } from './icons.jsx';
@@ -46,6 +46,11 @@ export default function Footer() {
         <p className="mt-6 text-center text-xs text-zinc-500">
           Precios en pesos uruguayos ($ UYU), sujetos a cambios y disponibilidad. Consultá stock por WhatsApp.
           <br />© {new Date().getFullYear()} {SITE.brand}. Las marcas mencionadas pertenecen a sus respectivos titulares.
+        </p>
+        <p className="mt-4 text-center">
+          <a href="/admin" className="inline-flex items-center gap-1 text-[11px] text-zinc-600 transition hover:text-steel">
+            <Lock className="size-3" /> Administración
+          </a>
         </p>
       </div>
     </footer>
