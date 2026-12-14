@@ -1,20 +1,22 @@
 import { useState } from 'react';
 import { CATEGORY_ICONS } from './icons.jsx';
+import { resolveImage } from '../lib/imageCache.js';
 
 /** Imagen del producto con un fallback de marca si no hay foto o falla la carga. */
 export default function ProductImage({ product, className = '', large = false }) {
-  const [failed, setFailed] = useState(false);
+  const [failedSrc, setFailedSrc] = useState(null);
+  const failed = failedSrc === product.image;
   const Icon = CATEGORY_ICONS[product.category] ?? CATEGORY_ICONS.limpieza;
 
   if (product.image && !failed) {
     return (
       <div className={`relative overflow-hidden bg-gradient-to-b from-zinc-800/40 to-ink-900 ${className}`}>
         <img
-          src={product.image}
+          src={resolveImage(product.image)}
           alt={`${product.name} ${product.presentation}`}
           loading="lazy"
           decoding="async"
-          onError={() => setFailed(true)}
+          onError={() => setFailedSrc(product.image)}
           className="h-full w-full object-contain p-4 transition duration-500 group-hover:scale-105"
         />
       </div>

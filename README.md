@@ -36,7 +36,8 @@ car-society/
 │   │   ├── Catalog.jsx         # Ruta /
 │   │   └── Admin.jsx           # Ruta /admin (se descarga solo si entrás ahí)
 │   ├── App.jsx, main.jsx, index.css
-├── scripts/hash-pin.mjs        # Genera el hash del PIN del panel
+├── api/admin.js                # Función de Vercel: publica productos y fotos en GitHub
+├── scripts/hash-pin.mjs        # Genera el hash del PIN del modo local
 ├── vercel.json                 # Hace que /admin funcione al recargar
 └── .env.example                # Variables de entorno de ejemplo
 ```
@@ -46,36 +47,53 @@ car-society/
 - Las presentaciones de un mismo producto (ej. V-FLOC 500 ml / 1,5 L / 3 L / 5 L) se muestran en **una sola tarjeta** con selector de tamaño; el precio y el mensaje de WhatsApp cambian según la presentación que elijas.
 - Buscador instantáneo (ignora tildes y entiende palabras como *vitrificado*, *shampoo*, *cuero*), filtro por categoría y orden por precio/nombre.
 - Cada producto tiene su enlace propio (`/?p=v-paint-pro-50-ml`) para compartir por Instagram o WhatsApp.
-- `/admin`: panel con PIN para crear, editar, ocultar y eliminar productos, y exportar/importar el JSON.
+- `/admin`: panel con PIN para crear, editar, ocultar y eliminar productos, cargar fotos en lote y **publicar con un botón** (ver sección 2).
 
 ---
 
-## 2. Persistencia: leé esto antes de publicar
+## 2. Panel de administración (`/admin`)
 
-Vercel (plan gratuito) publica archivos estáticos: **no hay base de datos**. Por eso:
+El panel publica los cambios **directo en tu repositorio de GitHub** (productos y fotos) usando una función gratuita de Vercel (`api/admin.js`). Vercel detecta el cambio y actualiza el sitio solo en 1 o 2 minutos. No hace falta bajar ni subir archivos a mano.
 
-| Qué | Dónde se guarda | ¿Quién lo ve? |
-|---|---|---|
-| Catálogo oficial | `src/data/products.json` en tu repo de GitHub | Todos los clientes |
-| Cambios hechos en `/admin` | `localStorage` de **tu** navegador | Solo vos (vista previa) |
+**Qué podés hacer:**
 
-**Flujo para actualizar precios o productos:**
+- **Fotos en lote:** arrastrás todas las fotos juntas y se asignan solas por el nombre del archivo. `v-floc.jpg` va a todas las presentaciones de V-FLOC y `v-floc-5-l.jpg` solo a la de 5 L. Las que no reconoce las elegís de una lista. Se achican y comprimen solas, no hace falta prepararlas.
+- **Precios:** se editan directo en la tabla. Escribís el número y das Enter.
+- **Nuevo producto**, **Agregar otra presentación** (copia un producto existente para cargar otro tamaño) y **Editar** (foto, descripción, modo de uso, etc.).
+- **Selección múltiple:** marcás varios y los mostrás, ocultás o eliminás de una vez.
+- **Filtros rápidos:** sin foto, fichas a verificar, ocultos.
+- **Publicar cambios:** sube las fotos nuevas a `public/products/` y actualiza `src/data/products.json` en **un solo commit**.
 
-1. Entrá a `tu-sitio.vercel.app/admin` y hacé los cambios (se ven al instante en ese navegador, con un aviso naranja de “vista previa”).
-2. Tocá **Exportar JSON**: se descarga `products.json`.
-3. En GitHub, abrí `src/data/products.json` → ícono del lápiz (o *Add file → Upload files*) → reemplazalo por el archivo descargado → **Commit changes**.
-4. Vercel detecta el commit y vuelve a publicar en ~1 minuto. Listo: lo ven todos.
-5. (Opcional) En el panel, tocá **Descartar** para limpiar la vista previa local.
+Mientras no publiques, los cambios quedan como **borrador en tu navegador**: los ves en el catálogo con un aviso naranja de "vista previa", pero tus clientes no. **Descartar cambios** vuelve a lo publicado.
 
-> **Importar JSON** sirve para recuperar un respaldo o pasar los cambios de una computadora a otra.
-> **Imágenes subidas desde el panel** se guardan comprimidas dentro del JSON. Sirve para probar, pero el `localStorage` tiene un límite de ~5 MB: para el catálogo definitivo usá archivos en `public/products/`.
+Si editás desde dos dispositivos a la vez, el panel avisa antes de pisar una versión más nueva.
 
-### Opción avanzada: editar sin hacer commit (Supabase, gratis)
+### Configurar la publicación automática (una sola vez, ~5 minutos)
 
-Si más adelante querés que los cambios del panel se publiquen solos:
+**1. Crear un token de GitHub** (es la llave que usa el panel para guardar en tu repo):
 
-- **Rápido:** subí `products.json` a un *bucket* público de Supabase Storage (o cualquier URL pública) y poné esa URL en la variable `VITE_PRODUCTS_URL`. El catálogo la carga en vivo (y usa el JSON del repo como respaldo). Para actualizar, reemplazás ese archivo desde el dashboard de Supabase, sin redeploy.
-- **Completo:** una tabla `products` en Supabase con *Row Level Security* (lectura pública, escritura solo para tu usuario con Supabase Auth) y cambiar `ProductsContext.jsx` para leer y escribir ahí. Así el panel queda protegido de verdad (el PIN actual es solo una puerta en el navegador).
+1. Entrá a https://github.com/settings/personal-access-tokens/new (*Fine-grained token*).
+2. **Token name:** `car-society-panel`. **Expiration:** la más larga que te permita (o *No expiration*).
+3. **Repository access:** *Only select repositories* → `car-society`.
+4. **Permissions → Repository permissions → Contents:** *Read and write*. No hace falta ningún otro.
+5. **Generate token** y copiá el valor (empieza con `github_pat_…`). Se ve una sola vez.
+
+**2. Cargar las variables en Vercel** (*Project → Settings → Environment Variables*):
+
+| Variable | Valor |
+|---|---|
+| `ADMIN_PIN` | Tu contraseña del panel (usá una larga) |
+| `GITHUB_TOKEN` | El token del paso anterior |
+| `GITHUB_REPO` | `marcosdc2003/car-society` |
+| `GITHUB_BRANCH` | `main` (la rama que publica Vercel) |
+
+**3. Redeployar:** *Deployments → ⋯ → Redeploy*. Al entrar a `/admin` vas a ver "Modo publicación" debajo del botón Entrar.
+
+> **Seguridad:** el PIN y el token viven solo en el servidor de Vercel. Van sin el prefijo `VITE_` justamente para que nunca lleguen al navegador. El PIN se verifica en la función y cada intento fallido tiene una demora. El token solo puede tocar este repositorio. Si alguna vez sospechás que se filtró, revocalo en GitHub y generá otro.
+
+### Modo local (sin configurar nada)
+
+Si las variables de arriba no están cargadas (o usás `npm run preview`), el panel funciona en **modo local**: editás, ves la vista previa y tocás **Exportar JSON** para reemplazar `src/data/products.json` en GitHub a mano. El PIN de este modo es `carsociety` (cambialo con `VITE_ADMIN_PIN_HASH`, ver más abajo).
 
 ---
 
@@ -89,40 +107,33 @@ Uruguay: `598` + celular sin el 0 → `099 123 456` = **`59899123456`**.
 - En Vercel: variable `VITE_WHATSAPP_NUMBER` (recomendado), **o**
 - en `src/config/site.js`, cambiá el valor de respaldo `'59899123456'`.
 
-### PIN del panel `/admin`
-
-PIN por defecto en desarrollo: `carsociety`. **Cambialo antes de publicar:**
-
-```bash
-npm run hash-pin -- TU_PIN_SECRETO
-```
-
-Copiá la línea `VITE_ADMIN_PIN_HASH=...` que imprime y cargala en Vercel. Así el PIN no queda escrito en el código (solo su hash).
-
-> **Seguridad, sin vueltas:** como el sitio es estático, la verificación ocurre en el navegador. Alcanza para que un cliente no entre por accidente, pero no es una protección fuerte. El riesgo es bajo porque **el panel no puede cambiar lo que ven tus clientes**: eso solo pasa con un commit en tu GitHub. Usá un PIN largo y, si conectás una base de datos, pasá a Supabase Auth.
-
 ### Variables de entorno (resumen)
 
-| Variable | Obligatoria | Ejemplo |
+| Variable | Para qué | Ejemplo |
 |---|---|---|
-| `VITE_WHATSAPP_NUMBER` | Sí | `59899123456` |
-| `VITE_ADMIN_PIN_HASH` | Recomendada | salida de `npm run hash-pin` |
-| `VITE_ADMIN_PIN` | Alternativa al hash | `mi-pin-largo` |
-| `VITE_INSTAGRAM_URL` | No | `https://instagram.com/carsociety.uy` |
-| `VITE_PRODUCTS_URL` | No | URL pública de un `products.json` |
+| `VITE_WHATSAPP_NUMBER` | Botones de WhatsApp | `59899123456` |
+| `ADMIN_PIN` | Contraseña del panel (servidor) | `una-clave-larga` |
+| `GITHUB_TOKEN` | Publicar desde el panel (servidor) | `github_pat_…` |
+| `GITHUB_REPO` | Repo donde publicar | `marcosdc2003/car-society` |
+| `GITHUB_BRANCH` | Rama que publica Vercel | `main` |
+| `VITE_INSTAGRAM_URL` | Link en el pie (opcional) | `https://instagram.com/…` |
+| `VITE_ADMIN_PIN_HASH` | PIN del modo local (`npm run hash-pin -- TU_PIN`) | hash SHA-256 |
+| `VITE_PRODUCTS_URL` | Cargar el catálogo desde otra URL (opcional) | URL de un JSON |
 
-Para desarrollo local: copiá `.env.example` como `.env.local`. **Después de cambiar variables en Vercel hay que redeployar** (Deployments → ⋯ → Redeploy), porque Vite las incorpora al compilar.
+Para desarrollo local: copiá `.env.example` como `.env.local`. Con `npm run dev` la función `/api/admin` también corre localmente, así podés probar la publicación. **Después de cambiar variables en Vercel hay que redeployar**, porque se aplican al compilar.
 
 ---
 
 ## 4. Fotos de los productos
 
-1. Prepará fotos cuadradas (~800×800 px), fondo oscuro o transparente, en `.webp` o `.jpg` de menos de 150 KB.
-2. Nombralas con el **id** del producto (lo ves en el panel, debajo del nombre). Ej.: `v-paint-pro-50-ml.webp`.
-3. Subilas a `public/products/` (en GitHub: entrá a la carpeta → *Add file → Upload files*).
-4. En el panel, editá el producto y en **Imagen** poné `/products/v-paint-pro-50-ml.webp`. Exportá el JSON y subilo (paso 2 de Persistencia).
+La forma fácil es el panel: **Fotos en lote**, arrastrar, revisar las asignaciones, **Asignar** y después **Publicar cambios**.
 
-También acepta una URL externa (`https://...`). Si un producto no tiene foto, se muestra una tarjeta con el ícono de su categoría.
+Consejos para que se asignen solas:
+- Nombrá cada archivo como el producto: `restaurax.jpg`, `v-paint-pro.png`, `blend-paste-wax.webp` (mayúsculas, espacios y guiones dan igual).
+- Para una sola presentación, agregá el tamaño: `restaurax-1-5-l.jpg` o directamente el id que figura en el panel (`restaurax-1-5-l`).
+- Con **No reemplazar fotos existentes** marcado, solo completa los productos que todavía no tienen foto.
+
+También podés pegar en **Imagen** (al editar) una ruta `/products/archivo.webp` o una URL `https://…`. Si un producto no tiene foto, se muestra una tarjeta con el ícono de su categoría.
 
 ---
 
@@ -172,7 +183,7 @@ git push -u origin main
 
 1. En [vercel.com/new](https://vercel.com/new) elegí **Import Git Repository** → tu repo `car-society`.
 2. Vercel detecta **Vite** solo (Build: `npm run build`, Output: `dist`). No cambies nada.
-3. Desplegá **Environment Variables** y agregá `VITE_WHATSAPP_NUMBER` y `VITE_ADMIN_PIN_HASH`.
+3. Desplegá **Environment Variables** y agregá `VITE_WHATSAPP_NUMBER`, `ADMIN_PIN`, `GITHUB_TOKEN`, `GITHUB_REPO` y `GITHUB_BRANCH` (ver sección 2).
 4. **Deploy**. En ~1 minuto tenés `https://car-society.vercel.app`.
 5. (Opcional) *Settings → Domains* para conectar un dominio propio (ej. `carsociety.uy`).
 
@@ -184,7 +195,7 @@ A partir de ahí, **cada commit a `main` se publica automáticamente**.
 
 Las descripciones e indicaciones se redactaron a partir de la función conocida de cada línea Vonixx y de buenas prácticas de detailing. **No se incluyeron diluciones numéricas** que no se pudieron confirmar: en esos casos el campo dice “diluir según etiqueta”.
 
-Los productos cuya función específica **no se pudo verificar** quedaron marcados como **“Ficha a verificar”** (54 de 106). En el panel podés filtrarlos con *Solo a verificar*, completar descripción, uso y dilución con la etiqueta o la ficha técnica oficial de Vonixx, y desmarcar la casilla. Mientras sigan marcados, el cliente ve una descripción general y una invitación a consultar por WhatsApp la ficha completa.
+Los productos cuya función específica **no se pudo verificar** quedaron marcados como **“Ficha a verificar”** (54 de 106). En el panel los filtrás tocando el indicador *Fichas a verificar*, completar descripción, uso y dilución con la etiqueta o la ficha técnica oficial de Vonixx, y desmarcar la casilla. Mientras sigan marcados, el cliente ve una descripción general y una invitación a consultar por WhatsApp la ficha completa.
 
 ---
 

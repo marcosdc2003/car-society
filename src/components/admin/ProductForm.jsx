@@ -19,7 +19,7 @@ function Field({ label, hint, children, className = '' }) {
 }
 
 export default function ProductForm({ product, products, onSave, onClose }) {
-  const isNew = !product;
+  const isNew = !product?.id;
   const [form, setForm] = useState(() => {
     const p = product ?? EMPTY_PRODUCT;
     return { ...p, usageText: (p.usage ?? []).join('\n'), price: p.price || '' };
@@ -64,7 +64,7 @@ export default function ProductForm({ product, products, onSave, onClose }) {
         <div className="flex items-center justify-between border-b border-ink-700 px-5 py-4">
           <div>
             <h2 className="font-display text-2xl font-extrabold uppercase italic text-white">
-              {isNew ? 'Nuevo producto' : 'Editar producto'}
+              {isNew ? (product ? 'Nueva presentación' : 'Nuevo producto') : 'Editar producto'}
             </h2>
             {!isNew && <p className="font-mono text-xs text-zinc-500">id: {form.id}</p>}
           </div>

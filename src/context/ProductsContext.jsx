@@ -1,26 +1,36 @@
-import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
+import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import baseData from '../data/products.json';
 import { parseCatalogJson, sanitizeProduct } from '../lib/products.js';
+import { idbDel, idbGet, idbSet } from '../lib/idb.js';
 
 /*
- * PERSISTENCIA
- * ------------
- * 1. Fuente oficial: src/data/products.json (viaja dentro del deploy de Vercel).
- *    O, si definís VITE_PRODUCTS_URL, un JSON remoto (con products.json de respaldo).
- * 2. Cambios del panel: se guardan en el localStorage de TU navegador
- *    (solo vos los ves, como vista previa). Para publicarlos: Exportar JSON →
- *    reemplazar src/data/products.json en GitHub → Vercel redeploya solo.
+ * DATOS Y BORRADORES
+ * ------------------
+ * - Catálogo publicado: src/data/products.json (viaja en el deploy de Vercel).
+ *   En el panel, con la API configurada, se lee la última versión directo de GitHub.
+ * - Borrador: lo que editás en el panel se guarda en IndexedDB de TU navegador
+ *   hasta que tocás "Publicar". Solo vos lo ves (con un aviso de vista previa).
  */
 
-const STORAGE_KEY = 'cs_products_v1';
+const DRAFT_KEY = 'draft';
+const LEGACY_KEY = 'cs_products_v1';
 const ProductsContext = createContext(null);
+const channel = typeof BroadcastChannel !== 'undefined' ? new BroadcastChannel('cs_draft') : null;
 
-function readLocal() {
+async function readDraft() {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) return null;
-    const parsed = JSON.parse(raw);
-    return Array.isArray(parsed?.products) ? parsed : null;
+    const legacy = localStorage.getItem(LEGACY_KEY);
+    if (legacy) {
+      // Migra borradores de la versión anterior (localStorage)
+      const parsed = JSON.parse(legacy);
+      localStorage.removeItem(LEGACY_KEY);
+      if (Array.isArray(parsed?.products)) {
+        await idbSet(DRAFT_KEY, parsed);
+        return parsed;
+      }
+    }
+    const draft = await idbGet(DRAFT_KEY);
+    return Array.isArray(draft?.products) ? draft : null;
   } catch {
     return null;
   }
@@ -28,10 +38,23 @@ function readLocal() {
 
 export function ProductsProvider({ children }) {
   const [base, setBase] = useState(() => baseData.products.map(sanitizeProduct));
-  const [local, setLocal] = useState(readLocal);
+  const [baseSha, setBaseSha] = useState(null);
+  const [draft, setDraft] = useState(null);
+  const [ready, setReady] = useState(false);
   const [storageError, setStorageError] = useState('');
+  const writeSeq = useRef(0);
 
-  // JSON remoto opcional
+  useEffect(() => {
+    readDraft().then((d) => {
+      setDraft(d);
+      setReady(true);
+    });
+    const onMsg = () => readDraft().then(setDraft);
+    channel?.addEventListener('message', onMsg);
+    return () => channel?.removeEventListener('message', onMsg);
+  }, []);
+
+  // JSON remoto opcional (VITE_PRODUCTS_URL)
   useEffect(() => {
     const url = import.meta.env.VITE_PRODUCTS_URL;
     if (!url) return;
@@ -41,56 +64,66 @@ export function ProductsProvider({ children }) {
       .catch((e) => console.warn('No se pudo cargar VITE_PRODUCTS_URL, uso products.json', e));
   }, []);
 
-  // Sincroniza entre pestañas (catálogo abierto + panel)
-  useEffect(() => {
-    const onStorage = (e) => e.key === STORAGE_KEY && setLocal(readLocal());
-    window.addEventListener('storage', onStorage);
-    return () => window.removeEventListener('storage', onStorage);
-  }, []);
-
-  const products = local?.products ?? base;
+  const products = draft?.products ?? base;
 
   const save = useCallback((list) => {
     const payload = { products: list, savedAt: new Date().toISOString() };
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
-      setStorageError('');
-    } catch {
-      setStorageError(
-        'No hay más espacio en el navegador (≈5 MB). Usá URLs o archivos en /public/products en lugar de imágenes subidas.',
-      );
-      return false;
-    }
-    setLocal(payload);
+    setDraft(payload);
+    const seq = ++writeSeq.current;
+    idbSet(DRAFT_KEY, payload)
+      .then(() => {
+        if (seq === writeSeq.current) setStorageError('');
+        channel?.postMessage('changed');
+      })
+      .catch(() => setStorageError('No se pudo guardar el borrador en este navegador (¿modo incógnito o sin espacio?).'));
     return true;
+  }, []);
+
+  const clearDraft = useCallback(() => {
+    writeSeq.current += 1;
+    setDraft(null);
+    idbDel(DRAFT_KEY).finally(() => channel?.postMessage('changed'));
   }, []);
 
   const api = useMemo(
     () => ({
+      ready,
       products,
       baseProducts: base,
-      hasLocalChanges: !!local,
-      localSavedAt: local?.savedAt ?? null,
+      baseSha,
+      hasLocalChanges: !!draft,
+      localSavedAt: draft?.savedAt ?? null,
       storageError,
       upsertProduct: (product) => {
         const p = sanitizeProduct(product);
         const exists = products.some((x) => x.id === p.id);
         return save(exists ? products.map((x) => (x.id === p.id ? p : x)) : [...products, p]);
       },
-      removeProduct: (id) => save(products.filter((x) => x.id !== id)),
+      removeProducts: (ids) => {
+        const set = new Set(ids);
+        return save(products.filter((x) => !set.has(x.id)));
+      },
+      updateMany: (ids, patch) => {
+        const set = new Set(ids);
+        return save(products.map((x) => (set.has(x.id) ? sanitizeProduct({ ...x, ...patch(x) }) : x)));
+      },
       replaceAll: (list) => save(list.map(sanitizeProduct)),
-      discardLocalChanges: () => {
-        localStorage.removeItem(STORAGE_KEY);
-        setLocal(null);
+      discardLocalChanges: clearDraft,
+      /** Catálogo leído desde GitHub (última versión publicada). */
+      setRemoteBase: (list, sha) => {
+        setBase(list.map(sanitizeProduct));
+        setBaseSha(sha);
+      },
+      /** Tras publicar: lo publicado pasa a ser la base y se borra el borrador. */
+      markPublished: (list, sha) => {
+        setBase(list.map(sanitizeProduct));
+        setBaseSha(sha);
+        clearDraft();
       },
       exportJson: () =>
-        JSON.stringify(
-          { version: 1, updatedAt: new Date().toISOString().slice(0, 10), products },
-          null,
-          2,
-        ) + '\n',
+        JSON.stringify({ version: 1, updatedAt: new Date().toISOString().slice(0, 10), products }, null, 2) + '\n',
     }),
-    [products, base, local, storageError, save],
+    [ready, products, base, baseSha, draft, storageError, save, clearDraft],
   );
 
   return <ProductsContext.Provider value={api}>{children}</ProductsContext.Provider>;
