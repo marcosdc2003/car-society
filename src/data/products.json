@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "products": [
     {
       "id": "gladius-500-ml",
@@ -157,7 +157,7 @@
       "presentation": "500 ml",
       "category": "proteccion",
       "price": 850,
-      "image": "",
+      "image": "/products/sio2-pro-500-ml-mrg2rx.png",
       "description": "Sellador en spray a base de dióxido de silicio (SiO2). Aporta brillo intenso, deslizamiento y un fuerte efecto hidrofóbico (perlado del agua) con aplicación rápida. Ideal como protección rápida o mantenimiento de vitrificados.",
       "usage": [
         "Lavar y secar bien la superficie.",
