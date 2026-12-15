@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "products": [
     {
       "id": "gladius-500-ml",
@@ -1855,7 +1855,7 @@
       "presentation": "500 ml",
       "category": "limpieza",
       "price": 550,
-      "image": "",
+      "image": "/products/v-floc-500-ml-uvolqf.png",
       "description": "Shampoo automotivo neutro y concentrado, de alta espuma y gran rendimiento. Limpia sin remover ceras ni selladores y es apto para uso con espumador (snow foam) o balde.",
       "usage": [
         "Enjuagar el vehículo para retirar la suciedad suelta.",
@@ -1876,7 +1876,7 @@
       "presentation": "1,5 L",
       "category": "limpieza",
       "price": 980,
-      "image": "",
+      "image": "/products/v-floc-1-5-l-p52z6w.png",
       "description": "Shampoo automotivo neutro y concentrado, de alta espuma y gran rendimiento. Limpia sin remover ceras ni selladores y es apto para uso con espumador (snow foam) o balde.",
       "usage": [
         "Enjuagar el vehículo para retirar la suciedad suelta.",
@@ -1897,7 +1897,7 @@
       "presentation": "3 L",
       "category": "limpieza",
       "price": 1590,
-      "image": "",
+      "image": "/products/v-floc-3-l-58ga02.png",
       "description": "Shampoo automotivo neutro y concentrado, de alta espuma y gran rendimiento. Limpia sin remover ceras ni selladores y es apto para uso con espumador (snow foam) o balde.",
       "usage": [
         "Enjuagar el vehículo para retirar la suciedad suelta.",
@@ -1918,7 +1918,7 @@
       "presentation": "5 L",
       "category": "limpieza",
       "price": 1990,
-      "image": "",
+      "image": "/products/v-floc-5-l-6lelrt.png",
       "description": "Shampoo automotivo neutro y concentrado, de alta espuma y gran rendimiento. Limpia sin remover ceras ni selladores y es apto para uso con espumador (snow foam) o balde.",
       "usage": [
         "Enjuagar el vehículo para retirar la suciedad suelta.",
@@ -1939,7 +1939,7 @@
       "presentation": "500 ml",
       "category": "limpieza",
       "price": 550,
-      "image": "",
+      "image": "/products/v-mol-500-ml-5xt5ov.png",
       "description": "Producto de limpieza / prelavado de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -1960,7 +1960,7 @@
       "presentation": "1,5 L",
       "category": "limpieza",
       "price": 980,
-      "image": "",
+      "image": "/products/v-mol-1-5-l-945mg9.png",
       "description": "Producto de limpieza / prelavado de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -1981,7 +1981,7 @@
       "presentation": "5 L",
       "category": "limpieza",
       "price": 1990,
-      "image": "",
+      "image": "/products/v-mol-5-l-064ygn.png",
       "description": "Producto de limpieza / prelavado de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -2044,7 +2044,7 @@
       "presentation": "90 x 70 cm",
       "category": "accesorios",
       "price": 890,
-      "image": "",
+      "image": "/products/toalla-de-secado-1sps9v.png",
       "description": "Toalla de microfibra de gran tamaño y alta absorción para secar el vehículo de forma rápida y segura, reduciendo el riesgo de marcas y micro rayas.",
       "usage": [
         "Extender la toalla sobre el panel mojado y arrastrarla suavemente (sin frotar).",
@@ -2064,7 +2064,7 @@
       "presentation": "Unidad",
       "category": "accesorios",
       "price": 390,
-      "image": "",
+      "image": "/products/manopla-microfibra-jv43e3.png",
       "description": "Manopla de microfibra para lavado. Retiene la suciedad entre sus fibras y la aleja de la pintura, ideal para lavado con método de dos baldes.",
       "usage": [
         "Cargar la manopla con la solución de shampoo.",
@@ -2082,11 +2082,11 @@
       "id": "microfibra-felpuda",
       "name": "Microfibra felpuda",
       "brand": "",
-      "presentation": "Unidad",
+      "presentation": "60x40",
       "category": "accesorios",
-      "price": 390,
-      "image": "",
-      "description": "Paño de microfibra de pelo largo (felpuda), suave y esponjosa: ideal para retirar ceras, selladores y quick detailers sin marcar la pintura.",
+      "price": 200,
+      "image": "/products/microfibra-felpuda-cp4axt.png",
+      "description": "Paño de microfibra de pelo largo (felpuda), suave y esponjosa: ideal para retirar ceras, selladores y quick detailers sin marcar la pintura. ",
       "usage": [
         "Usar doblada en cuatro para tener varias caras limpias.",
         "Retirar el producto con pasadas suaves.",
@@ -2104,8 +2104,8 @@
       "brand": "",
       "presentation": "40 x 40 cm",
       "category": "accesorios",
-      "price": 200,
-      "image": "",
+      "price": 240,
+      "image": "/products/microfibra-40x40-ol2ftf.png",
       "description": "Paño de microfibra multiuso de 40 x 40 cm para limpieza de interiores, retiro de productos y tareas generales de detailing.",
       "usage": [
         "Doblar en cuatro para aprovechar varias caras.",
@@ -2125,7 +2125,7 @@
       "presentation": "Unidad",
       "category": "accesorios",
       "price": 380,
-      "image": "",
+      "image": "/products/cepillo-limpieza-neumaticos-sw9muy.png",
       "description": "Cepillo de cerdas firmes para limpiar a fondo los flancos de los neumáticos y retirar restos de suciedad y productos viejos.",
       "usage": [
         "Aplicar un limpiador multiuso sobre el neumático.",
@@ -2145,7 +2145,7 @@
       "presentation": "Medida mediana",
       "category": "accesorios",
       "price": 550,
-      "image": "",
+      "image": "/products/cepillo-limpieza-llanta-agujeros-med-4h6rp9.png",
       "description": "Cepillo para llantas, de tamaño medio, diseñado para entrar entre los rayos y agujeros de la llanta y limpiar el interior del barril.",
       "usage": [
         "Aplicar el limpiador de llantas con la llanta fría.",
@@ -2165,7 +2165,7 @@
       "presentation": "Kit x 5",
       "category": "accesorios",
       "price": 950,
-      "image": "",
+      "image": "/products/kit-5-pinceles-detallados-ext-kdh6vl.png",
       "description": "Kit de 5 pinceles de distintos tamaños para detalles exteriores: emblemas, rejillas, tuercas, llantas y uniones.",
       "usage": [
         "Usar con shampoo o limpiador multiuso diluido.",
@@ -2185,7 +2185,7 @@
       "presentation": "Kit x 5",
       "category": "accesorios",
       "price": 950,
-      "image": "",
+      "image": "/products/kit-5-pinceles-detallados-int-h1czz5.png",
       "description": "Kit de 5 pinceles de cerdas suaves para detalles interiores: rejillas de ventilación, botones, costuras y consola.",
       "usage": [
         "Usar en seco para polvo o con limpiador multiuso sobre el pincel.",
@@ -2205,7 +2205,7 @@
       "presentation": "Unidad",
       "category": "accesorios",
       "price": 300,
-      "image": "",
+      "image": "/products/pincel-interior-17oqde.png",
       "description": "Pincel de cerdas suaves para limpieza de interiores: rejillas, botones, costuras y rincones de difícil acceso.",
       "usage": [
         "Usar en seco para remover polvo o con un limpiador sobre el pincel.",
@@ -2224,7 +2224,7 @@
       "presentation": "Unidad",
       "category": "accesorios",
       "price": 300,
-      "image": "",
+      "image": "/products/pincel-exterior-rn1izz.png",
       "description": "Pincel para detalles exteriores: emblemas, rejillas, tuercas y uniones donde no entra la manopla.",
       "usage": [
         "Usar con shampoo o limpiador diluido.",
