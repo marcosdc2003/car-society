@@ -9,7 +9,7 @@
       "presentation": "500 ml",
       "category": "proteccion",
       "price": 990,
-      "image": "",
+      "image": "/products/gladius-500-ml-gjvdgf.png",
       "description": "Protector de pintura en spray de rápida aplicación, pensado para sumar brillo, deslizamiento y repelencia al agua como mantenimiento entre lavados.",
       "usage": [
         "Lavar y secar bien la superficie.",
@@ -19,7 +19,7 @@
       ],
       "dilution": "Listo para usar.",
       "precautions": "Aplicar a la sombra, sobre superficie fría. Mantener fuera del alcance de niños. Leer siempre la etiqueta antes de usar.",
-      "needsReview": true,
+      "needsReview": false,
       "visible": true,
       "featured": false
     },
@@ -30,7 +30,7 @@
       "presentation": "500 ml",
       "category": "proteccion",
       "price": 590,
-      "image": "",
+      "image": "/products/hidrox-fast-500-ml-wn734o.png",
       "description": "Tratamiento de protección hidrofóbica de aplicación rápida (versión FAST) para sumar repelencia al agua y facilitar la limpieza.",
       "usage": [
         "Lavar y secar bien la superficie.",
@@ -51,7 +51,7 @@
       "presentation": "240 ml",
       "category": "proteccion",
       "price": 800,
-      "image": "",
+      "image": "/products/hidrox-pro-240-ml-mmblz2.png",
       "description": "Tratamiento de protección hidrofóbica en su versión profesional (PRO), con mayor durabilidad que la versión FAST.",
       "usage": [
         "Lavar y secar bien la superficie.",
@@ -72,7 +72,7 @@
       "presentation": "500 ml",
       "category": "proteccion",
       "price": 1150,
-      "image": "",
+      "image": "/products/hidrox-pro-500-ml-nh2x8l.png",
       "description": "Tratamiento de protección hidrofóbica en su versión profesional (PRO), con mayor durabilidad que la versión FAST.",
       "usage": [
         "Lavar y secar bien la superficie.",
@@ -93,7 +93,7 @@
       "presentation": "500 ml",
       "category": "proteccion",
       "price": 1290,
-      "image": "",
+      "image": "/products/sinergy-paint-500-ml-fl5ns4.png",
       "description": "Protector de la línea Sinergy formulado específicamente para pintura: aporta brillo, protección y efecto hidrofóbico.",
       "usage": [
         "Lavar y secar bien la superficie.",
@@ -114,7 +114,7 @@
       "presentation": "500 ml",
       "category": "proteccion",
       "price": 1080,
-      "image": "",
+      "image": "/products/sinergy-plastic-500-ml-poiuoi.png",
       "description": "Protector de la línea Sinergy formulado para plásticos externos: realza el color y ayuda a protegerlos del desgaste y la intemperie.",
       "usage": [
         "Limpiar el plástico con un limpiador multiuso (APC) y dejar secar completamente.",
@@ -136,7 +136,7 @@
       "presentation": "500 ml",
       "category": "proteccion",
       "price": 1090,
-      "image": "",
+      "image": "/products/sinergy-wheel-500-ml-pte1r2.png",
       "description": "Protector de la línea Sinergy formulado para llantas: ayuda a repeler el polvo de freno y facilita la limpieza.",
       "usage": [
         "Lavar y secar la llanta en frío.",
@@ -178,7 +178,7 @@
       "presentation": "50 ml",
       "category": "proteccion",
       "price": 1730,
-      "image": "",
+      "image": "/products/v-energy-pro-50-ml-nzm8av.png",
       "description": "Vitrificador de la línea profesional V-Pro de Vonixx. Recubrimiento de alta durabilidad para aplicación por detailers o usuarios con experiencia.",
       "usage": [
         "Lavar y descontaminar la superficie. Si hay defectos (rayas, hologramas), pulir antes: el vitrificado sella el estado en que queda la superficie.",
@@ -200,7 +200,7 @@
       "presentation": "50 ml",
       "category": "proteccion",
       "price": 1850,
-      "image": "",
+      "image": "/products/v-leather-pro-50-ml-u7omqr.png",
       "description": "Vitrificador para cueros. Forma una capa protectora que ayuda a repeler líquidos y suciedad, reduce el desgaste por fricción y mantiene el tacto natural del cuero.",
       "usage": [
         "Limpiar a fondo el cuero con un limpiador específico (ej. HIGICOURO) y dejar secar completamente.",
@@ -222,7 +222,7 @@
       "presentation": "20 ml",
       "category": "proteccion",
       "price": 1100,
-      "image": "",
+      "image": "/products/v-light-20-ml-vufoe2.png",
       "description": "Vitrificador para faros y ópticas. Protege el policarbonato de los rayos UV y ayuda a retrasar el amarillamiento y la opacidad. Ideal para aplicar luego de una restauración/pulido de faros.",
       "usage": [
         "Lavar y descontaminar el faro (idealmente luego de pulirlo/restaurarlo). Si hay defectos (rayas, hologramas), pulir antes: el vitrificado sella el estado en que queda la superficie.",
@@ -244,7 +244,7 @@
       "presentation": "50 ml",
       "category": "proteccion",
       "price": 1680,
-      "image": "",
+      "image": "/products/v-light-pro-50-ml-uq19zd.png",
       "description": "Vitrificador profesional para faros y ópticas. Mayor rendimiento y durabilidad que la versión estándar: protege el policarbonato del UV y retrasa el amarillamiento.",
       "usage": [
         "Lavar y descontaminar el faro (idealmente luego de pulirlo/restaurarlo). Si hay defectos (rayas, hologramas), pulir antes: el vitrificado sella el estado en que queda la superficie.",
@@ -266,7 +266,7 @@
       "presentation": "20 ml",
       "category": "proteccion",
       "price": 1180,
-      "image": "",
+      "image": "/products/v-paint-20-ml-6oz16j.png",
       "description": "Vitrificador cerámico para pintura. Crea una capa de protección dura y brillante que repele agua y suciedad, facilita el lavado y protege contra contaminantes y rayos UV. Presentación ideal para iniciarse en el vitrificado.",
       "usage": [
         "Lavar y descontaminar el vehículo. Si hay defectos (rayas, hologramas), pulir antes: el vitrificado sella el estado en que queda la superficie.",
@@ -288,7 +288,7 @@
       "presentation": "50 ml",
       "category": "proteccion",
       "price": 2100,
-      "image": "",
+      "image": "/products/v-paint-pro-50-ml-r82l2n.png",
       "description": "Vitrificador cerámico profesional para pintura, de la línea V-Pro. Máxima dureza, brillo y durabilidad: protección de largo plazo contra contaminantes, UV y lavados frecuentes. Recomendado para detailers o usuarios con experiencia.",
       "usage": [
         "Lavar y descontaminar el vehículo. Si hay defectos (rayas, hologramas), pulir antes: el vitrificado sella el estado en que queda la superficie.",
@@ -310,7 +310,7 @@
       "presentation": "50 ml",
       "category": "proteccion",
       "price": 1750,
-      "image": "",
+      "image": "/products/v-plastic-pro-50-ml-7iud1y.png",
       "description": "Vitrificador profesional para plásticos externos sin pintar (paragolpes texturados, molduras, estribos). Renueva el tono oscuro y forma una protección duradera contra UV y lavados.",
       "usage": [
         "Lavar y descontaminar el plástico. Si hay defectos (rayas, hologramas), pulir antes: el vitrificado sella el estado en que queda la superficie.",
@@ -332,7 +332,7 @@
       "presentation": "500 ml",
       "category": "ceras",
       "price": 950,
-      "image": "",
+      "image": "/products/blend-cleaner-black-wax-500-ml-bh6sa5.png",
       "description": "Cera limpiadora de la línea Blend (carnaúba + sílica) desarrollada para colores oscuros. Limpia levemente, realza la profundidad del negro y protege en un solo paso.",
       "usage": [
         "Lavar y secar bien el vehículo. Idealmente, descontaminar con clay bar para mejor adherencia.",
@@ -374,7 +374,7 @@
       "presentation": "500 ml",
       "category": "ceras",
       "price": 1350,
-      "image": "",
+      "image": "/products/blend-cleaner-wax-3-en-1-500-ml-2nrv0a.png",
       "description": "Cera limpiadora 3 en 1 de la línea Blend (carnaúba + sílica): limpia, abrillanta y protege en un solo paso. Ayuda a remover oxidación leve y marcas superficiales mientras deja una capa de protección.",
       "usage": [
         "Lavar y secar bien el vehículo. Idealmente, descontaminar con clay bar para mejor adherencia.",
@@ -395,7 +395,7 @@
       "presentation": "100 ml",
       "category": "ceras",
       "price": 1350,
-      "image": "",
+      "image": "/products/blend-paste-wax-100-ml-lgswxp.png",
       "description": "Cera en pasta de la línea Blend, que combina carnaúba con sílica (SiO2): el brillo cálido de la carnaúba con mayor durabilidad y repelencia al agua.",
       "usage": [
         "Lavar y secar bien el vehículo. Idealmente, descontaminar con clay bar para mejor adherencia.",
@@ -416,7 +416,7 @@
       "presentation": "500 ml",
       "category": "ceras",
       "price": 890,
-      "image": "",
+      "image": "/products/blend-spray-500-ml-9v0s5s.png",
       "description": "Cera en spray de la línea Blend (carnaúba + sílica). Brillo, deslizamiento y efecto hidrofóbico en minutos; ideal para mantenimiento después de cada lavado.",
       "usage": [
         "Lavar y secar bien la superficie.",
@@ -437,7 +437,7 @@
       "presentation": "500 ml",
       "category": "ceras",
       "price": 890,
-      "image": "",
+      "image": "/products/blend-spray-black-500-ml-n15t3t.png",
       "description": "Cera en spray de la línea Blend (carnaúba + sílica) desarrollada para colores oscuros: realza el negro profundo y deja brillo y protección rápida.",
       "usage": [
         "Lavar y secar bien la superficie.",
@@ -458,7 +458,7 @@
       "presentation": "1,5 L",
       "category": "ceras",
       "price": 1180,
-      "image": "",
+      "image": "/products/carnauba-express-1-5-l-31aqwy.png",
       "description": "Cera de carnaúba de aplicación rápida en formato rendidor, para dar brillo y protección de forma práctica.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -479,7 +479,7 @@
       "presentation": "120 ml",
       "category": "ceras",
       "price": 750,
-      "image": "",
+      "image": "/products/carnauba-hybrid-wax-120-ml-fsf7ya.png",
       "description": "Cera en pasta híbrida: combina carnaúba con polímeros sintéticos para lograr el brillo cálido de la cera natural con mayor durabilidad.",
       "usage": [
         "Lavar y secar bien el vehículo. Idealmente, descontaminar con clay bar para mejor adherencia.",
@@ -500,7 +500,7 @@
       "presentation": "240 ml",
       "category": "ceras",
       "price": 1050,
-      "image": "",
+      "image": "/products/carnauba-hybrid-wax-240-ml-4dtlll.png",
       "description": "Cera en pasta híbrida: combina carnaúba con polímeros sintéticos para lograr el brillo cálido de la cera natural con mayor durabilidad.",
       "usage": [
         "Lavar y secar bien el vehículo. Idealmente, descontaminar con clay bar para mejor adherencia.",
@@ -521,7 +521,7 @@
       "presentation": "500 ml",
       "category": "ceras",
       "price": 790,
-      "image": "",
+      "image": "/products/carnauba-plus-500-ml-fa7cks.png",
       "description": "Cera de carnaúba para pintura: brillo, profundidad de color y protección contra la intemperie.",
       "usage": [
         "Lavar y secar bien el vehículo. Idealmente, descontaminar con clay bar para mejor adherencia.",
@@ -542,7 +542,7 @@
       "presentation": "500 ml",
       "category": "ceras",
       "price": 580,
-      "image": "",
+      "image": "/products/carnauba-tok-final-500-ml-0r4r8l.png",
       "description": "Producto de “toque final” con carnaúba: realza el brillo, elimina marcas leves de polvo y huellas y deja la pintura suave al tacto. Ideal para retoques rápidos.",
       "usage": [
         "Lavar y secar bien la superficie.",
@@ -563,7 +563,7 @@
       "presentation": "240 ml",
       "category": "ceras",
       "price": 490,
-      "image": "",
+      "image": "/products/intense-240-ml-gl866j.png",
       "description": "Producto de protección y acabado de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -584,7 +584,7 @@
       "presentation": "500 ml",
       "category": "ceras",
       "price": 750,
-      "image": "",
+      "image": "/products/intense-500-ml-segw65.png",
       "description": "Producto de protección y acabado de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -605,7 +605,7 @@
       "presentation": "1,5 L",
       "category": "ceras",
       "price": 1500,
-      "image": "",
+      "image": "/products/intense-1-5-l-44h317.png",
       "description": "Producto de protección y acabado de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -626,7 +626,7 @@
       "presentation": "500 ml",
       "category": "ceras",
       "price": 950,
-      "image": "",
+      "image": "/products/makker-500-ml-w8zasp.png",
       "description": "Producto de protección y acabado de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -647,7 +647,7 @@
       "presentation": "100 ml",
       "category": "ceras",
       "price": 1350,
-      "image": "",
+      "image": "/products/native-black-wax-100-ml-5z19ji.png",
       "description": "Cera en pasta de carnaúba de la línea Native, formulada para colores oscuros. Aporta brillo húmedo, profundidad al negro y protección.",
       "usage": [
         "Lavar y secar bien el vehículo. Idealmente, descontaminar con clay bar para mejor adherencia.",
@@ -668,7 +668,7 @@
       "presentation": "500 ml",
       "category": "ceras",
       "price": 950,
-      "image": "",
+      "image": "/products/native-cleaner-wax-500-ml-yraz6k.png",
       "description": "Cera limpiadora de carnaúba de la línea Native: limpia suavemente la pintura, devuelve brillo y deja una capa protectora en un solo paso.",
       "usage": [
         "Lavar y secar bien el vehículo. Idealmente, descontaminar con clay bar para mejor adherencia.",
@@ -689,7 +689,7 @@
       "presentation": "500 ml",
       "category": "ceras",
       "price": 680,
-      "image": "",
+      "image": "/products/native-spray-wax-500-ml-swft42.png",
       "description": "Cera de carnaúba en spray de la línea Native: brillo y protección rápida, ideal como mantenimiento después del lavado.",
       "usage": [
         "Lavar y secar bien la superficie.",
@@ -710,7 +710,7 @@
       "presentation": "240 ml",
       "category": "ceras",
       "price": 550,
-      "image": "",
+      "image": "/products/restaurax-240-ml-eafov1.png",
       "description": "Restaurador de plásticos. Devuelve el color oscuro y el aspecto de nuevo a plásticos y gomas resecas u opacas, internas y externas, dejando una película protectora.",
       "usage": [
         "Limpiar el plástico con un limpiador multiuso (APC) y dejar secar completamente.",
@@ -732,7 +732,7 @@
       "presentation": "500 ml",
       "category": "ceras",
       "price": 850,
-      "image": "",
+      "image": "/products/restaurax-500-ml-vb0svk.png",
       "description": "Restaurador de plásticos. Devuelve el color oscuro y el aspecto de nuevo a plásticos y gomas resecas u opacas, internas y externas, dejando una película protectora.",
       "usage": [
         "Limpiar el plástico con un limpiador multiuso (APC) y dejar secar completamente.",
@@ -754,7 +754,7 @@
       "presentation": "1,5 L",
       "category": "ceras",
       "price": 1850,
-      "image": "",
+      "image": "/products/restaurax-1-5-l-shsje4.png",
       "description": "Restaurador de plásticos. Devuelve el color oscuro y el aspecto de nuevo a plásticos y gomas resecas u opacas, internas y externas, dejando una película protectora.",
       "usage": [
         "Limpiar el plástico con un limpiador multiuso (APC) y dejar secar completamente.",
@@ -776,7 +776,7 @@
       "presentation": "400 ml",
       "category": "ceras",
       "price": 650,
-      "image": "",
+      "image": "/products/restaurax-aerosol-400-ml-lmh9a7.png",
       "description": "Restaurador de plásticos en formato aerosol, práctico para zonas amplias o de difícil acceso. Devuelve el color oscuro a plásticos y gomas.",
       "usage": [
         "Limpiar el plástico y dejar secar.",
@@ -797,7 +797,7 @@
       "presentation": "500 ml",
       "category": "ceras",
       "price": 550,
-      "image": "",
+      "image": "/products/spell-500-ml-9pl8va.png",
       "description": "Producto de protección y acabado de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -818,7 +818,7 @@
       "presentation": "500 ml",
       "category": "ceras",
       "price": 850,
-      "image": "",
+      "image": "/products/tryon-500-ml-4itg95.png",
       "description": "Producto de protección y acabado de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -839,7 +839,7 @@
       "presentation": "1,5 L",
       "category": "ceras",
       "price": 1550,
-      "image": "",
+      "image": "/products/tryon-1-5-l-59i31b.png",
       "description": "Producto de protección y acabado de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -860,7 +860,7 @@
       "presentation": "500 ml",
       "category": "ceras",
       "price": 850,
-      "image": "",
+      "image": "/products/v80-selante-sintetico-500-ml-59ln6y.png",
       "description": "Sellador sintético para pintura. Forma una capa de polímeros con mayor durabilidad que una cera tradicional, con brillo tipo espejo y efecto hidrofóbico.",
       "usage": [
         "Lavar y secar bien el vehículo. Idealmente, descontaminar con clay bar para mejor adherencia.",
@@ -881,7 +881,7 @@
       "presentation": "1,5 L",
       "category": "ceras",
       "price": 1890,
-      "image": "",
+      "image": "/products/verse-protector-de-plasticos-1-5-l-1d4k0g.png",
       "description": "Protector de plásticos para interiores y exteriores. Renueva el aspecto, ayuda a proteger del sol y deja un acabado uniforme.",
       "usage": [
         "Limpiar el plástico con un limpiador multiuso (APC) y dejar secar completamente.",
@@ -903,7 +903,7 @@
       "presentation": "500 ml",
       "category": "ceras",
       "price": 890,
-      "image": "",
+      "image": "/products/verse-protector-de-plasticos-500-ml-9jlzqw.png",
       "description": "Protector de plásticos para interiores y exteriores. Renueva el aspecto, ayuda a proteger del sol y deja un acabado uniforme.",
       "usage": [
         "Limpiar el plástico con un limpiador multiuso (APC) y dejar secar completamente.",
@@ -925,7 +925,7 @@
       "presentation": "400 ml",
       "category": "neumaticos",
       "price": 590,
-      "image": "",
+      "image": "/products/durax-aerosol-400-ml-475bm3.png",
       "description": "Acondicionador de neumáticos en aerosol: aplicación rápida para devolver el color negro y el brillo a la goma.",
       "usage": [
         "Lavar el neumático con un limpiador multiuso (APC) y cepillo para remover la suciedad y restos de productos viejos.",
@@ -947,7 +947,7 @@
       "presentation": "500 ml",
       "category": "neumaticos",
       "price": 890,
-      "image": "",
+      "image": "/products/revox-500-ml-ptiw1o.png",
       "description": "Renovador de neumáticos. Devuelve el negro profundo a la goma y deja una película protectora con acabado brillante.",
       "usage": [
         "Lavar el neumático con un limpiador multiuso (APC) y cepillo para remover la suciedad y restos de productos viejos.",
@@ -969,7 +969,7 @@
       "presentation": "1,5 L",
       "category": "neumaticos",
       "price": 1550,
-      "image": "",
+      "image": "/products/revox-1-5-l-gkcxhp.png",
       "description": "Renovador de neumáticos. Devuelve el negro profundo a la goma y deja una película protectora con acabado brillante.",
       "usage": [
         "Lavar el neumático con un limpiador multiuso (APC) y cepillo para remover la suciedad y restos de productos viejos.",
@@ -991,7 +991,7 @@
       "presentation": "500 ml",
       "category": "neumaticos",
       "price": 890,
-      "image": "",
+      "image": "/products/rexer-500-ml-lvv6gp.png",
       "description": "Acondicionador de neumáticos de la línea Vonixx: renueva el color negro de la goma.",
       "usage": [
         "Lavar el neumático con un limpiador multiuso (APC) y cepillo para remover la suciedad y restos de productos viejos.",
@@ -1013,7 +1013,7 @@
       "presentation": "500 ml",
       "category": "neumaticos",
       "price": 890,
-      "image": "",
+      "image": "/products/shiny-500-ml-m7azl4.png",
       "description": "Abrillantador de neumáticos. Realza el negro de la goma con acabado brillante y aspecto de nuevo.",
       "usage": [
         "Lavar el neumático con un limpiador multiuso (APC) y cepillo para remover la suciedad y restos de productos viejos.",
@@ -1035,7 +1035,7 @@
       "presentation": "1,5 L",
       "category": "neumaticos",
       "price": 1590,
-      "image": "",
+      "image": "/products/shiny-1-5-l-lfc517.png",
       "description": "Abrillantador de neumáticos. Realza el negro de la goma con acabado brillante y aspecto de nuevo.",
       "usage": [
         "Lavar el neumático con un limpiador multiuso (APC) y cepillo para remover la suciedad y restos de productos viejos.",
@@ -1057,7 +1057,7 @@
       "presentation": "500 ml",
       "category": "limpieza",
       "price": 550,
-      "image": "",
+      "image": "/products/acidus-fast-500-ml-l64wi5.png",
       "description": "Limpiador de base ácida listo para usar, para la remoción de incrustaciones, polvo de freno adherido y manchas minerales en llantas y otras superficies compatibles.",
       "usage": [
         "Trabajar con la llanta fría y a la sombra.",
@@ -1078,7 +1078,7 @@
       "presentation": "1,5 L",
       "category": "limpieza",
       "price": 850,
-      "image": "",
+      "image": "/products/acidus-pro-1-5-l-nm79zt.png",
       "description": "Limpiador de base ácida concentrado (versión PRO) para la remoción de incrustaciones, óxido superficial y manchas minerales en llantas y superficies compatibles.",
       "usage": [
         "Diluir según etiqueta y tipo de suciedad.",
@@ -1099,7 +1099,7 @@
       "presentation": "1,5 L",
       "category": "limpieza",
       "price": 750,
-      "image": "",
+      "image": "/products/citron-1-5-l-audwh4.png",
       "description": "Limpiador / desengrasante multiuso de base cítrica, para suciedad de uso diario en distintas superficies del vehículo.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -1120,7 +1120,7 @@
       "presentation": "500 ml",
       "category": "limpieza",
       "price": 550,
-      "image": "",
+      "image": "/products/delet-500-ml-inqsgp.png",
       "description": "Producto de limpieza de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -1141,7 +1141,7 @@
       "presentation": "5 L",
       "category": "limpieza",
       "price": 1350,
-      "image": "",
+      "image": "/products/delet-5-l-xxdhio.png",
       "description": "Producto de limpieza de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -1162,7 +1162,7 @@
       "presentation": "1,5 L",
       "category": "limpieza",
       "price": 650,
-      "image": "",
+      "image": "/products/extractus-1-5-l-ou9lj5.png",
       "description": "Limpiador para tapizados, alfombras y moquetas, formulado para usar con máquina extractora (lavado de interiores). Remueve suciedad y manchas de uso.",
       "usage": [
         "Aspirar bien el tapizado o alfombra.",
@@ -1183,7 +1183,7 @@
       "presentation": "5 L",
       "category": "limpieza",
       "price": 1500,
-      "image": "",
+      "image": "/products/extractus-5-l-3wsagx.png",
       "description": "Limpiador para tapizados, alfombras y moquetas, formulado para usar con máquina extractora (lavado de interiores). Remueve suciedad y manchas de uso.",
       "usage": [
         "Aspirar bien el tapizado o alfombra.",
@@ -1204,7 +1204,7 @@
       "presentation": "500 ml",
       "category": "limpieza",
       "price": 750,
-      "image": "",
+      "image": "/products/flexus-500-ml-dmxtvv.png",
       "description": "Producto de limpieza de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -1225,7 +1225,7 @@
       "presentation": "240 ml",
       "category": "limpieza",
       "price": 780,
-      "image": "",
+      "image": "/products/focus-240-ml-gkbwtn.png",
       "description": "Producto de limpieza / preparación de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
