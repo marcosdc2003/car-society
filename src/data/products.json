@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "products": [
     {
       "id": "gladius-500-ml",
@@ -353,7 +353,7 @@
       "presentation": "240 ml",
       "category": "ceras",
       "price": 890,
-      "image": "",
+      "image": "/products/blend-cleaner-wax-3-en-1-240-ml-wq0diy.webp",
       "description": "Cera limpiadora 3 en 1 de la línea Blend (carnaúba + sílica): limpia, abrillanta y protege en un solo paso. Ayuda a remover oxidación leve y marcas superficiales mientras deja una capa de protección.",
       "usage": [
         "Lavar y secar bien el vehículo. Idealmente, descontaminar con clay bar para mejor adherencia.",
@@ -1246,7 +1246,7 @@
       "presentation": "500 ml",
       "category": "limpieza",
       "price": 690,
-      "image": "",
+      "image": "/products/glazy-500-ml-fxp1g1.webp",
       "description": "Limpiador de vidrios. Remueve grasitud, marcas de dedos y suciedad dejando los cristales transparentes y sin vetas.",
       "usage": [
         "Trabajar con el vidrio frío y a la sombra.",
@@ -1267,7 +1267,7 @@
       "presentation": "1,5 L",
       "category": "limpieza",
       "price": 980,
-      "image": "",
+      "image": "/products/glazy-1-5-l-o1axz5.webp",
       "description": "Limpiador de vidrios. Remueve grasitud, marcas de dedos y suciedad dejando los cristales transparentes y sin vetas.",
       "usage": [
         "Trabajar con el vidrio frío y a la sombra.",
@@ -1288,7 +1288,7 @@
       "presentation": "5 L",
       "category": "limpieza",
       "price": 1550,
-      "image": "",
+      "image": "/products/glazy-5-l-zo962s.webp",
       "description": "Limpiador de vidrios. Remueve grasitud, marcas de dedos y suciedad dejando los cristales transparentes y sin vetas.",
       "usage": [
         "Trabajar con el vidrio frío y a la sombra.",
@@ -1309,7 +1309,7 @@
       "presentation": "240 ml",
       "category": "limpieza",
       "price": 790,
-      "image": "",
+      "image": "/products/hydrox-wash-240-ml-0zd5bt.webp",
       "description": "Shampoo automotivo que lava y suma una capa de protección con efecto hidrofóbico, ideal para mantener vehículos vitrificados o encerados.",
       "usage": [
         "Enjuagar el vehículo para retirar la suciedad suelta.",
@@ -1330,7 +1330,7 @@
       "presentation": "500 ml",
       "category": "limpieza",
       "price": 1100,
-      "image": "",
+      "image": "/products/hydrox-wash-500-ml-94zetp.webp",
       "description": "Shampoo automotivo que lava y suma una capa de protección con efecto hidrofóbico, ideal para mantener vehículos vitrificados o encerados.",
       "usage": [
         "Enjuagar el vehículo para retirar la suciedad suelta.",
@@ -1351,7 +1351,7 @@
       "presentation": "1,5 L",
       "category": "limpieza",
       "price": 650,
-      "image": "",
+      "image": "/products/impact-1-5-l-t7m1to.webp",
       "description": "Producto de limpieza de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -1372,7 +1372,7 @@
       "presentation": "3 L",
       "category": "limpieza",
       "price": 950,
-      "image": "",
+      "image": "/products/impact-3-l-f3qplm.webp",
       "description": "Producto de limpieza de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -1393,7 +1393,7 @@
       "presentation": "5 L",
       "category": "limpieza",
       "price": 1290,
-      "image": "",
+      "image": "/products/impact-5-l-ef2inp.webp",
       "description": "Producto de limpieza de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -1414,7 +1414,7 @@
       "presentation": "500 ml",
       "category": "limpieza",
       "price": 680,
-      "image": "",
+      "image": "/products/izer-500-ml-afsu68.webp",
       "description": "Producto de limpieza de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -1435,7 +1435,7 @@
       "presentation": "1,5 L",
       "category": "limpieza",
       "price": 990,
-      "image": "",
+      "image": "/products/izer-1-5-l-fns97x.webp",
       "description": "Producto de limpieza de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -1456,7 +1456,7 @@
       "presentation": "3 L",
       "category": "limpieza",
       "price": 1550,
-      "image": "",
+      "image": "/products/izer-3-l-5ce13n.webp",
       "description": "Producto de limpieza de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -1477,7 +1477,7 @@
       "presentation": "1,5 L",
       "category": "limpieza",
       "price": 1180,
-      "image": "",
+      "image": "/products/moto-v-lava-motos-1-5-l-ogyf36.webp",
       "description": "Limpiador formulado para motos: remueve suciedad, grasa liviana y barro de carenados, motor y partes metálicas.",
       "usage": [
         "Con la moto fría y a la sombra, proteger componentes eléctricos sensibles.",
@@ -1498,7 +1498,7 @@
       "presentation": "500 ml",
       "category": "limpieza",
       "price": 550,
-      "image": "",
+      "image": "/products/moto-v-lava-motos-500-ml-ydo826.webp",
       "description": "Limpiador formulado para motos: remueve suciedad, grasa liviana y barro de carenados, motor y partes metálicas.",
       "usage": [
         "Con la moto fría y a la sombra, proteger componentes eléctricos sensibles.",
@@ -1519,7 +1519,7 @@
       "presentation": "500 ml",
       "category": "limpieza",
       "price": 780,
-      "image": "",
+      "image": "/products/prizm-500-ml-in1lic.webp",
       "description": "Producto de limpieza / descontaminación de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -1540,7 +1540,7 @@
       "presentation": "1,5 L",
       "category": "limpieza",
       "price": 1150,
-      "image": "",
+      "image": "/products/prizm-1-5-l-zi1of8.webp",
       "description": "Producto de limpieza / descontaminación de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -1561,7 +1561,7 @@
       "presentation": "500 ml",
       "category": "limpieza",
       "price": 550,
-      "image": "",
+      "image": "/products/revelax-500-ml-ghtoco.webp",
       "description": "Producto de preparación de superficie de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -1582,7 +1582,7 @@
       "presentation": "500 ml",
       "category": "limpieza",
       "price": 550,
-      "image": "",
+      "image": "/products/sintra-fast-500-ml-rs05bg.webp",
       "description": "Limpiador multiuso (APC) listo para usar. Para plásticos, gomas, tapizados, burletes, motor y llantas, removiendo suciedad y grasitud de uso diario.",
       "usage": [
         "Pulverizar sobre la superficie o sobre una microfibra.",
@@ -1603,7 +1603,7 @@
       "presentation": "1,5 L",
       "category": "limpieza",
       "price": 650,
-      "image": "",
+      "image": "/products/sintra-pro-1-5-l-jva9p3.webp",
       "description": "Limpiador multiuso (APC) concentrado, versión profesional y rendidora. Permite preparar distintas diluciones según el nivel de suciedad: interiores, plásticos, gomas, motor y llantas.",
       "usage": [
         "Diluir según etiqueta (dilución más fuerte para suciedad pesada, más suave para interiores).",
@@ -1624,7 +1624,7 @@
       "presentation": "3 L",
       "category": "limpieza",
       "price": 950,
-      "image": "",
+      "image": "/products/sintra-pro-3-l-0g772y.webp",
       "description": "Limpiador multiuso (APC) concentrado, versión profesional y rendidora. Permite preparar distintas diluciones según el nivel de suciedad: interiores, plásticos, gomas, motor y llantas.",
       "usage": [
         "Diluir según etiqueta (dilución más fuerte para suciedad pesada, más suave para interiores).",
@@ -1645,7 +1645,7 @@
       "presentation": "5 L",
       "category": "limpieza",
       "price": 1290,
-      "image": "",
+      "image": "/products/sintra-pro-5-l-xr24jq.webp",
       "description": "Limpiador multiuso (APC) concentrado, versión profesional y rendidora. Permite preparar distintas diluciones según el nivel de suciedad: interiores, plásticos, gomas, motor y llantas.",
       "usage": [
         "Diluir según etiqueta (dilución más fuerte para suciedad pesada, más suave para interiores).",
@@ -1666,7 +1666,7 @@
       "presentation": "1,5 L",
       "category": "limpieza",
       "price": 1650,
-      "image": "",
+      "image": "/products/strike-1-5-l-ltsgjy.webp",
       "description": "Producto de limpieza de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -1687,7 +1687,7 @@
       "presentation": "500 ml",
       "category": "limpieza",
       "price": 780,
-      "image": "",
+      "image": "/products/strike-500-ml-dalk4k.webp",
       "description": "Producto de limpieza de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -1708,7 +1708,7 @@
       "presentation": "500 ml",
       "category": "limpieza",
       "price": 690,
-      "image": "",
+      "image": "/products/v-eco-fast-500-ml-kym2xm.webp",
       "description": "Lavado ecológico sin enjuague (lavado en seco), listo para usar. Limpia y abrillanta la carrocería con poca suciedad usando muy poca agua.",
       "usage": [
         "Usar solo en vehículos con suciedad leve (polvo).",
@@ -1729,7 +1729,7 @@
       "presentation": "1,5 L",
       "category": "limpieza",
       "price": 1250,
-      "image": "",
+      "image": "/products/v-eco-pro-1-5-l-h10jnt.webp",
       "description": "Lavado ecológico sin enjuague (lavado en seco) concentrado, versión profesional rendidora para preparar en pulverizador.",
       "usage": [
         "Diluir según etiqueta en un pulverizador.",
@@ -1750,7 +1750,7 @@
       "presentation": "1,5 L",
       "category": "limpieza",
       "price": 650,
-      "image": "",
+      "image": "/products/vertex-1-5-l-rkgqp7.webp",
       "description": "Producto de limpieza de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -1771,7 +1771,7 @@
       "presentation": "5 L",
       "category": "limpieza",
       "price": 990,
-      "image": "",
+      "image": "/products/vertex-5-l-nk5mq8.webp",
       "description": "Producto de limpieza de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -1792,7 +1792,7 @@
       "presentation": "500 ml",
       "category": "limpieza",
       "price": 690,
-      "image": "",
+      "image": "/products/vexus-500-ml-81gc9i.webp",
       "description": "Producto de limpieza de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -1813,7 +1813,7 @@
       "presentation": "1,5 L",
       "category": "limpieza",
       "price": 980,
-      "image": "",
+      "image": "/products/vexus-1-5-l-8kuxkr.webp",
       "description": "Producto de limpieza de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -1834,7 +1834,7 @@
       "presentation": "5 L",
       "category": "limpieza",
       "price": 1550,
-      "image": "",
+      "image": "/products/vexus-5-l-1801kg.webp",
       "description": "Producto de limpieza de la línea Vonixx.",
       "usage": [
         "Leer la etiqueta para confirmar la dilución y superficies compatibles.",
@@ -2002,7 +2002,7 @@
       "presentation": "500 ml",
       "category": "cuero",
       "price": 730,
-      "image": "",
+      "image": "/products/hidracouro-500-ml-dy99q0.webp",
       "description": "Hidratante de cueros. Nutre y recupera la suavidad del cuero, ayudando a prevenir resecamiento y grietas, con acabado natural.",
       "usage": [
         "Limpiar el cuero previamente (ej. con HIGICOURO) y dejar secar.",
@@ -2023,7 +2023,7 @@
       "presentation": "500 ml",
       "category": "cuero",
       "price": 690,
-      "image": "",
+      "image": "/products/higicouro-500-ml-9mdpw4.webp",
       "description": "Limpiador de cueros. Remueve suciedad, grasitud y marcas de uso de asientos, volante y paneles de cuero sin resecarlo.",
       "usage": [
         "Pulverizar sobre un cepillo de cerdas suaves o microfibra (no directamente en costuras o perforaciones).",
